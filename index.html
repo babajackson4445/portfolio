@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarvesh Mishra — HR Recruiter &amp; Human Connection Specialist</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══ FUTURISTIC LOADER ═══ -->
+  <div id="loader">
+    <div class="loader-bg"></div>
+    <div class="loader-grid"></div>
+    <div class="loader-inner">
+      <div class="loader-ring loader-ring-1"></div>
+      <div class="loader-ring loader-ring-2"></div>
+      <div class="loader-ring loader-ring-3"></div>
+      <div class="loader-core">
+        <div class="loader-core-dot"></div>
+      </div>
+      <div class="loader-text">
+        <span class="loader-name">SM</span>
+      </div>
+    </div>
+    <div class="loader-scanline"></div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar-track">
+        <div class="loader-bar-fill" id="loaderBar"></div>
+      </div>
+      <div class="loader-bar-label">
+        <span class="loader-status" id="loaderStatus">Initializing</span>
+        <span class="loader-pct" id="loaderPct">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ───── NAVBAR ───── -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#hero">
+        <div class="nav-logo-mark">SM</div>
+        Sarvesh Mishra
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#milestones">Milestones</a></li>
+        <li><a href="#contact" class="nav-cta">Connect</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       HERO — IMMERSIVE SPATIAL ENTRY
+  ══════════════════════════════════════ -->
+  <section id="hero">
+    <!-- abstract ambient 3D elements -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="mesh-grid"></div>
+    <div class="hero-sphere"></div>
+    <div class="hero-ring-1"></div>
+    <div class="hero-ring-2"></div>
+
+    <div class="hero-content">
+
+      <!-- LEFT: Text -->
+      <div class="hero-text" data-aos="fade-right">
+        <div class="hero-label">
+          <div class="hero-label-dot"></div>
+          HR Recruiter &amp; Talent Acquisition
+        </div>
+
+        <h1>
+          Sarvesh
+          <span class="italic">Mishra</span>
+        </h1>
+
+        <div class="hero-tagline">
+          <div class="hero-tagline-line"></div>
+          Soft Skills &amp; Employability Trainer &nbsp;·&nbsp; New Delhi
+        </div>
+
+        <p class="hero-desc">
+          A human-centered professional with hands-on experience training learners at two
+          Industrial Training Institutes. Now channeling communication excellence, empathy,
+          and digital fluency into an HR Recruiter and Talent Acquisition role — where
+          people always come first.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Get In Touch
+          </a>
+          <a href="resume.html" class="btn btn-ghost">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+
+        <div class="hero-contacts">
+          <div class="hero-contact-line"><i class="fas fa-phone"></i> +91 6394261853</div>
+          <div class="hero-contact-line"><i class="fas fa-envelope"></i> mishrasarvesh6394@gmail.com</div>
+          <div class="hero-contact-line"><i class="fas fa-map-marker-alt"></i> New Delhi, India</div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Photo with 3D chrome frame -->
+      <div class="hero-visual" data-aos="fade-left">
+        <div class="photo-container">
+          <!-- orbital rings around photo -->
+          <div class="photo-ring"></div>
+          <div class="photo-ring-2"></div>
+
+          <!-- floating data chip top-right -->
+          <div class="photo-chip">
+            <span class="photo-chip-val">ToT</span>
+            <span class="photo-chip-label">CSTARI Certified</span>
+          </div>
+
+          <!-- floating warm chip bottom-left -->
+          <div class="photo-chip-warm">
+            <span class="photo-chip-val">#1</span>
+            <span class="photo-chip-label">NSTI CSA Trade</span>
+          </div>
+
+          <!-- main photo with chrome translucent frame -->
+          <div class="photo-frame">
+            <img src="assets/images/profile.jpg" alt="Sarvesh Mishra — HR Recruiter" />
+            <div class="photo-nameplate">
+              <span class="photo-nameplate-name">Sarvesh Mishra</span>
+              <span class="photo-nameplate-role">HR Recruiter &nbsp;·&nbsp; Entry Level &nbsp;·&nbsp; New Delhi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       ABOUT — HUMAN CONNECTION
+  ══════════════════════════════════════ -->
+  <section id="about" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-eyebrow">Professional Snapshot</div>
+        <h2>Human-Centered <span class="hi">Focus Areas</span></h2>
+        <div class="section-rule">
+          <div class="section-rule-line"></div>
+          <div class="section-rule-dot"></div>
+          <div class="section-rule-line"></div>
+        </div>
+        <p class="section-desc">
+          Employability Skills and Soft Skills Trainer with experience at two Industrial Training Institutes (ITIs),
+          seeking an entry-level HR Recruiter or Talent Acquisition role. Brings communication, presentation,
+          mentoring and digital literacy skills to candidate sourcing, resume screening, interview coordination
+          and candidate engagement.
+        </p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="about-icon"><i class="fas fa-search"></i></div>
+          <h3>Hiring Process</h3>
+          <p>Talent Acquisition, Candidate Sourcing, Resume Screening, Shortlisting and Interview Scheduling.</p>
+        </div>
+        <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="about-icon"><i class="fas fa-handshake"></i></div>
+          <h3>Candidate Support</h3>
+          <p>Candidate Engagement, Follow-up, Job Description Matching and Onboarding Coordination.</p>
+        </div>
+        <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="about-icon"><i class="fas fa-database"></i></div>
+          <h3>HR Support</h3>
+          <p>Recruitment Database Management, MIS Reporting and HR Documentation.</p>
+        </div>
+        <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="320">
+          <div class="about-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h3>Training &amp; Mentoring</h3>
+          <p>Delivered Soft Skills and Employability training at ITIs, building workplace readiness in learners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════ -->
+  <section id="skills" class="section">
+    <div class="orb orb-2" style="top:10%;right:-100px;opacity:.5;"></div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-eyebrow">What I Bring</div>
+        <h2>Core <span class="hi">Skills</span></h2>
+        <div class="section-rule">
+          <div class="section-rule-line"></div>
+          <div class="section-rule-dot"></div>
+          <div class="section-rule-line"></div>
+        </div>
+      </div>
+      <div class="skills-wrapper">
+        <div class="skills-col" data-aos="fade-right">
+          <span class="skills-col-label">Skill Categories</span>
+
+          <h3 class="skills-subtitle"><i class="fas fa-users"></i> People Skills</h3>
+          <div class="focus-tags">
+            <span class="tag">Communication</span>
+            <span class="tag">Interpersonal Skills</span>
+            <span class="tag">Presentation</span>
+            <span class="tag">Mentoring</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Leadership</span>
+          </div>
+
+          <h3 class="skills-subtitle"><i class="fas fa-brain"></i> Professional Skills</h3>
+          <div class="focus-tags">
+            <span class="tag tag-green">Problem-Solving</span>
+            <span class="tag tag-green">Critical Thinking</span>
+            <span class="tag tag-green">Time Management</span>
+            <span class="tag tag-green">Adaptability</span>
+          </div>
+
+          <h3 class="skills-subtitle"><i class="fas fa-laptop-code"></i> Technical Skills</h3>
+          <div class="focus-tags">
+            <span class="tag tag-blue">MS Word</span>
+            <span class="tag tag-blue">MS Excel</span>
+            <span class="tag tag-blue">PowerPoint</span>
+            <span class="tag tag-blue">Email Writing</span>
+            <span class="tag tag-blue">Internet Navigation</span>
+            <span class="tag tag-blue">Report Preparation</span>
+          </div>
+        </div>
+
+        <div class="skills-col" data-aos="fade-left">
+          <span class="skills-col-label">Competency Levels</span>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Communication &amp; Presentation</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Mentoring &amp; Training Delivery</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Candidate Engagement &amp; Follow-up</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>MS Office Suite</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Resume Screening &amp; Shortlisting</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>MIS Reporting &amp; HR Documentation</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       EXPERIENCE
+  ══════════════════════════════════════ -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-eyebrow">Career Journey</div>
+        <h2>Professional <span class="hi">Experience</span></h2>
+        <div class="section-rule">
+          <div class="section-rule-line"></div>
+          <div class="section-rule-dot"></div>
+          <div class="section-rule-line"></div>
+        </div>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="timeline-year">
+            <span class="timeline-year-val">2025</span>
+            <span class="timeline-year-label">– 2026</span>
+          </div>
+          <div class="timeline-body">
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <h3>Soft Skills Trainer</h3>
+                <span class="company"><i class="fas fa-building"></i> WITZ ITI &mdash; Akbarpur, Ambedkar Nagar (U.P.)</span>
+              </div>
+              <ul class="timeline-points">
+                <li>Delivered soft skills training to ITI learners, building communication and workplace readiness.</li>
+                <li>Covered professional communication, teamwork, work ethics and presentation skills.</li>
+                <li>Engaged learners through interactive sessions, assessments and mentoring support.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>Soft Skills Training</span>
+                <span>Communication</span>
+                <span>Mentoring</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="timeline-year">
+            <span class="timeline-year-val">2023</span>
+            <span class="timeline-year-label">– 2024</span>
+          </div>
+          <div class="timeline-body">
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <h3>Employability Skills Trainer</h3>
+                <span class="company"><i class="fas fa-building"></i> Haji Abdullah ITI &mdash; Akbarpur, Ambedkar Nagar (U.P.)</span>
+              </div>
+              <ul class="timeline-points">
+                <li>Delivered employability skills training to support learners in developing essential workplace competencies.</li>
+                <li>Helped students build job-readiness skills including resume writing, interview prep and digital literacy.</li>
+                <li>Maintained training records, attendance and progress reports for the institute.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>Employability Training</span>
+                <span>Digital Literacy</span>
+                <span>Report Preparation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       EDUCATION
+  ══════════════════════════════════════ -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-eyebrow">Academics &amp; Certifications</div>
+        <h2>Academic <span class="hi">Achievements</span></h2>
+        <div class="section-rule">
+          <div class="section-rule-line"></div>
+          <div class="section-rule-dot"></div>
+          <div class="section-rule-line"></div>
+        </div>
+      </div>
+      <div class="education-list">
+
+        <div class="education-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="edu-index">01</div>
+          <div class="edu-body">
+            <h3>Training of Trainers (Employability Skills) — ToT</h3>
+            <span class="edu-institute">CSTARI, Kolkata</span>
+            <span class="edu-year">Nov 2025</span>
+            <p>Certified by the Central Staff Training &amp; Research Institute (CSTARI) under DGET, Ministry of Skill Development &amp; Entrepreneurship.</p>
+          </div>
+        </div>
+
+        <div class="education-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="edu-index">02</div>
+          <div class="edu-body">
+            <h3>CITS — Computer Software Applications (CSA)</h3>
+            <span class="edu-institute">National Skill Training Institute (NSTI), Dehradun</span>
+            <span class="edu-year">2024 – 2025</span>
+            <p>Craft Instructor Training Scheme in Computer Software Applications. <strong>Awarded Top Rank in CSA Trade</strong> at NSTI Dehradun.</p>
+          </div>
+        </div>
+
+        <div class="education-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="edu-index">03</div>
+          <div class="edu-body">
+            <h3>Bachelor of Science (B.Sc.)</h3>
+            <span class="edu-institute">University of Allahabad, Prayagraj</span>
+            <span class="edu-year">2020 – 2023</span>
+            <p>Completed undergraduate education from one of India's premier central universities.</p>
+          </div>
+        </div>
+
+        <div class="education-card" data-aos="fade-up" data-aos-delay="320">
+          <div class="edu-index">04</div>
+          <div class="edu-body">
+            <h3>Intermediate — Class 12</h3>
+            <span class="edu-institute">Sarla International Academy, Basti</span>
+            <span class="edu-year">2020</span>
+            <p>Completed higher secondary education with a focus on science stream.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       MILESTONES
+  ══════════════════════════════════════ -->
+  <section id="milestones" class="section section-alt">
+    <div class="orb orb-1" style="top:-80px;left:-80px;opacity:.6;"></div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-eyebrow">Achievements</div>
+        <h2>Professional <span class="hi">Milestones</span></h2>
+        <div class="section-rule">
+          <div class="section-rule-line"></div>
+          <div class="section-rule-dot"></div>
+          <div class="section-rule-line"></div>
+        </div>
+      </div>
+      <div class="milestones-grid">
+        <div class="milestone-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="milestone-icon"><i class="fas fa-trophy"></i></div>
+          <h3>Top Rank — CSA Trade</h3>
+          <p>Awarded <strong>Top Rank in Computer Software Applications (CSA) Trade</strong> at National Skill Training Institute (NSTI), Dehradun (2024–2025).</p>
+        </div>
+        <div class="milestone-card glass-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="milestone-icon"><i class="fas fa-award"></i></div>
+          <h3>Recognized for Professionalism</h3>
+          <p>Recognized by institutional leadership for <strong>professionalism, positive attitude and teamwork</strong> throughout training assignments.</p>
+        </div>
+        <div class="milestone-card glass-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="milestone-icon"><i class="fas fa-certificate"></i></div>
+          <h3>ToT Certified — CSTARI</h3>
+          <p>Successfully completed the <strong>Training of Trainers (Employability Skills)</strong> certification from CSTARI, Kolkata in November 2025.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section id="contact" class="section">
+    <div class="orb orb-3" style="bottom:0;right:5%;opacity:.7;"></div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-eyebrow">Get In Touch</div>
+        <h2>Let's <span class="hi">Connect</span></h2>
+        <div class="section-rule">
+          <div class="section-rule-line"></div>
+          <div class="section-rule-dot"></div>
+          <div class="section-rule-line"></div>
+        </div>
+        <p class="section-desc">
+          Open to entry-level HR Recruiter and Talent Acquisition opportunities.
+          Human connection is at the heart of everything I do — let's start a conversation.
+        </p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-item">
+            <span class="contact-icon"><i class="fas fa-phone"></i></span>
+            <div><h4>Phone</h4><a href="tel:+916394261853">+91 6394261853</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+            <div><h4>Email</h4><a href="mailto:mishrasarvesh6394@gmail.com">mishrasarvesh6394@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+            <div><h4>Location</h4><span>New Delhi, India</span></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon"><i class="fas fa-briefcase"></i></span>
+            <div><h4>Open To</h4><span>Entry-Level HR &amp; Talent Acquisition Roles</span></div>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contactForm" data-aos="fade-left">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="john@company.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="HR Opportunity / Collaboration" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── FOOTER ───── -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Sarvesh Mishra</span>
+        <p>HR Recruiter &amp; Talent Acquisition (Entry Level) &nbsp;&middot;&nbsp; Soft Skills Trainer</p>
+        <div class="footer-rule"></div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#milestones">Milestones</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="mailto:mishrasarvesh6394@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+916394261853" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Sarvesh Mishra. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="scroll-top" id="scrollTop">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
